@@ -219,7 +219,13 @@ der Evangelischen Kirche von Kurhessen-Waldeck. (Verfasst als Dezernent für Wel
 16. [Kammer der Evangelischen Kirche in Deutschland für Weltweite Ökumene, Impulspapier „Ökumene in der evangelisch-theologischen Aus- und Fortbildung in Deutschland“, hg. v. der Evangelischen Kirche in Deutschland, Hannover, 2021.][14]
 
 17. Richebächer, Wilhelm (ed.), "Doing Theology" in the Face of Intercultural Challenges and in Global Diakonia, Studies in the Intercultural History of Christianity, Vol. 169, Berlin, New York et al., 2023.
+    
+19. Richebächer, W., (Hg. Zus. mit Moritz Fischer und Erna Zonne-Gätjens), Intercultural Theology as an Interdisciplinary Science, Studies in the Intercultural History of Christianity, Vol. 175, Berlin, New York et al., 2026.
+    
+21. “Peacebuilding as Testing Ground of Intercultural Theologies”, in: Intercultural Theology as an Interdisciplinary Science, Studies in the Intercultural History of Christianity, Vol. 175, Berlin, New York et al., 2026.
 
+
+    
 ==============================================================
 
 #### Unveröffentlichte Vorträge, Artikel etc.  
@@ -417,4 +423,4 @@ Deutsche Evangelische Weltmission nach 1945 in der Schnittstelle zwischen den Na
 [12]:https://wilhelm.richebaecher.org/assets/pdfs/Prophetic_dialogue_based_on_Missio_Dei_Triunius_Verbum_SVD_3-4_2023.pdf
 [13]:https://wilhelm.richebaecher.org/assets/pdfs/Können_wir_Frieden_schaffen_Eisenhüttenstadt_Apr_2024.pdf
 [14]:https://wilhelm.richebaecher.org/assets/pdfs/Ökumene_in_der_evangelisch_theologischen_Aus_und_Fortbildung.pdf
-(15):https://wilhelm.richebaecher.org/assets/pdfs/Missio Dei in Today’s World_review_2025.pdf 
+
