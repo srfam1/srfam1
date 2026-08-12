@@ -1,7 +1,2 @@
-### "Missio Dei - Way out of the colonial mission-paradigm?"
-June 10, 2025 -  Conference of the Academy of mission at the University of Hamburg June 10- 12 Hamburg, Head-topic 'Mission postkolonial - geht das?'  
-
-### "Peacebuilding as touchstone of Intercultural Theology"
-June 12, 2025 - Workshop of the Faculty of The University of Applied Sciences for Intercultural Theology (FIT) Hermannsburg, Hermannsburg 12-13 June 2025
-
-
+### "Openness for opponents in a transforming community- What Intercultural Theology ca contribute to the development and profile of democratic cultures
+3-5 September 2026 - Workshop of the former Faculty of The university of Applied Sciences for Intercultural Theology (FIT) Hermannsburg in cooperation with members of Faculty of V.I.D. Stavanger, Stavanger.
