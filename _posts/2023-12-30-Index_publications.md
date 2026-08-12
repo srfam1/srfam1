@@ -180,7 +180,7 @@ nicht-westlicher Missionsbewegungen.“ Reihe Interkulturalität & Religion/ Int
 
 75. Richebächer, W., 'Prophetic dialogue: A chance for intercultural ecumenical cooperation and the reform of missiology', in: W. Richebächer, ed., "Doing Theology" in the Face of Intercultural Challenges and in Global Diakonia, Studies in the Intercultural History of Christianity, Vol. 169, Berlin, New York et al., 2023, 137-159. 
 
- 
+76. WR, Rezension zu: Missio Dei in Today’s World, L.T.Stanislaus, C.Tauchner (eds.), SIM 130, Siegburg: Franz Schmitt Verlag, 2025, in: Mission Studies 2/4/2026.  
 ______________________________________________________________
 
 #### Mit anderen gemeinsam verfasst bzw. herausgegeben / veröffentlicht 
@@ -402,7 +402,7 @@ Deutsche Evangelische Weltmission nach 1945 in der Schnittstelle zwischen den Na
 83)	[Können wir Frieden schaffen? Eisenhüttenstadt 5. Apr. 2024.][13]
 
 84) "Spiegel der Missionsgeschichte. 73 Jahre 'Jahrbuch Mission' 1951 bis 2024", in: Mission als Mosaik. Ein umstrittener Begriff weltweit im Wandel. Jahrbuch Mission, hg. v. Evangelischen Missionswerk in Deutschland und vom Verband evangelischer Missionskonferenzen, Hamburg, 2024, 55-62.
-
+     
 [1]:https://wilhelm.richebaecher.org/assets/pdfs/Schöpfung_das_sind_Mensch_und_Natur.pdf
 [2]:https://wilhelm.richebaecher.org/assets/pdfs/Sprachfähigkeit_Ziel_theol_Ausbildung_2020.pdf
 [3]:https://wilhelm.richebaecher.org/assets/pdfs/When_life_ties_together_2020.pdf
@@ -417,3 +417,4 @@ Deutsche Evangelische Weltmission nach 1945 in der Schnittstelle zwischen den Na
 [12]:https://wilhelm.richebaecher.org/assets/pdfs/Prophetic_dialogue_based_on_Missio_Dei_Triunius_Verbum_SVD_3-4_2023.pdf
 [13]:https://wilhelm.richebaecher.org/assets/pdfs/Können_wir_Frieden_schaffen_Eisenhüttenstadt_Apr_2024.pdf
 [14]:https://wilhelm.richebaecher.org/assets/pdfs/Ökumene_in_der_evangelisch_theologischen_Aus_und_Fortbildung.pdf
+(15):https://wilhelm.richebaecher.org/assets/pdfs/Missio Dei in Today’s World_review_2025.pdf 
