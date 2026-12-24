@@ -180,7 +180,10 @@ nicht-westlicher Missionsbewegungen.“ Reihe Interkulturalität & Religion/ Int
 
 75. Richebächer, W., 'Prophetic dialogue: A chance for intercultural ecumenical cooperation and the reform of missiology', in: W. Richebächer, ed., "Doing Theology" in the Face of Intercultural Challenges and in Global Diakonia, Studies in the Intercultural History of Christianity, Vol. 169, Berlin, New York et al., 2023, 137-159. 
 
-76. WR, Rezension zu: Missio Dei in Today’s World, L.T.Stanislaus, C.Tauchner (eds.), SIM 130, Siegburg: Franz Schmitt Verlag, 2025, in: Mission Studies 2/4/2026.  
+76. WR, Rezension zu: Missio Dei in Today’s World, L.T.Stanislaus, C.Tauchner (eds.), SIM 130, Siegburg: Franz Schmitt Verlag, 2025, in: Mission Studies 2/4/2026.
+
+77. “Peacebuilding as Testing Ground of Intercultural Theologies”, in: Intercultural Theology as an Interdisciplinary Science, Studies in the Intercultural History of Christianity, Vol. 175, Berlin, New York et al., 2026.
+
 ______________________________________________________________
 
 #### Mit anderen gemeinsam verfasst bzw. herausgegeben / veröffentlicht 
@@ -221,8 +224,6 @@ der Evangelischen Kirche von Kurhessen-Waldeck. (Verfasst als Dezernent für Wel
 17. Richebächer, Wilhelm (ed.), "Doing Theology" in the Face of Intercultural Challenges and in Global Diakonia, Studies in the Intercultural History of Christianity, Vol. 169, Berlin, New York et al., 2023.
     
 19. Richebächer, W., (Hg. Zus. mit Moritz Fischer und Erna Zonne-Gätjens), Intercultural Theology as an Interdisciplinary Science, Studies in the Intercultural History of Christianity, Vol. 175, Berlin, New York et al., 2026.
-    
-21. “Peacebuilding as Testing Ground of Intercultural Theologies”, in: Intercultural Theology as an Interdisciplinary Science, Studies in the Intercultural History of Christianity, Vol. 175, Berlin, New York et al., 2026.
 
 
     
