@@ -8,7 +8,7 @@ background: '/img/posts/Konferenzteilnehmer_in_Aktion.jpg'
 
 ### Index of all publications
 Verzeichnis von Schriften und Vorträgen 
-  [Stand Frühling 2024]
+  [Stand Winter 2026_27]
  
 Prof. em. Dr. Wilhelm Richebächer
   
@@ -182,7 +182,9 @@ nicht-westlicher Missionsbewegungen.“ Reihe Interkulturalität & Religion/ Int
 
 76. WR, Rezension zu: Missio Dei in Today’s World, L.T.Stanislaus, C.Tauchner (eds.), SIM 130, Siegburg: Franz Schmitt Verlag, 2025, in: Mission Studies 2/4/2026.
 
-77. “Peacebuilding as Testing Ground of Intercultural Theologies”, in: Intercultural Theology as an Interdisciplinary Science, Studies in the Intercultural History of Christianity, Vol. 175, Berlin, New York et al., 2026.
+77. WR, Rezension zu: Johannes Weth, Weltweite Kirche vor Ort. Interkulturelle Ekklesiologie im Anschluss an Wolfhart Pannenberg und Jürgen Moltmann, Leipzig: EVA, 2022, in: ZMiss 52, 1/2026, 225- 227.
+
+78. “Peacebuilding as Testing Ground of Intercultural Theologies”, in: Intercultural Theology as an Interdisciplinary Science, Studies in the Intercultural History of Christianity, Vol. 175, Berlin, New York et al., 2026.
 
 ______________________________________________________________
 
@@ -222,6 +224,8 @@ der Evangelischen Kirche von Kurhessen-Waldeck. (Verfasst als Dezernent für Wel
 16. [Kammer der Evangelischen Kirche in Deutschland für Weltweite Ökumene, Impulspapier „Ökumene in der evangelisch-theologischen Aus- und Fortbildung in Deutschland“, hg. v. der Evangelischen Kirche in Deutschland, Hannover, 2021.][14]
 
 17. Richebächer, Wilhelm (ed.), "Doing Theology" in the Face of Intercultural Challenges and in Global Diakonia, Studies in the Intercultural History of Christianity, Vol. 169, Berlin, New York et al., 2023.
+
+18. Richebächer, W., (verfasst zus. mit Moritz Fischer, Claudia Hoffmann, Veit Arlt), Epochale Wandlungsprozesse. Südverschiebung des Christentums und ihre Auswirkungen. Symposium zum 65. Geburtstag von Andreas Heuser, 13./14.Februar 2026, ZMiss 52, 1/2026, 216- 220. 
     
 19. Richebächer, W., (Hg. Zus. mit Moritz Fischer und Erna Zonne-Gätjens), Intercultural Theology as an Interdisciplinary Science, Studies in the Intercultural History of Christianity, Vol. 175, Berlin, New York et al., 2026.
 
