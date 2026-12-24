@@ -2,7 +2,7 @@
 layout: post
 title: "Index of all publications and public speeches"
 subtitle: "State Winter 2026_27"
-date: 2026-12-24 16:50:00 
+date: 2023-12-30 18:50:00 
 background: '/img/posts/Konferenzteilnehmer_in_Aktion.jpg'
 ---
 
