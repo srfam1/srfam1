@@ -2,7 +2,7 @@
 layout: post
 title: "Index of all publications and public speeches"
 subtitle: "State Winter 2026_27"
-date: 2023-12-30 18:43:00 
+date: 2026-12-24 16:50:00 
 background: '/img/posts/Konferenzteilnehmer_in_Aktion.jpg'
 ---
 
@@ -292,7 +292,6 @@ Impulsreferat AK Weltanschauungsfragen 10.Dez. 2003, HdK
 
 28)	Die Bedeutung der christlichen Mission für die öffentliche Verantwortung, Impulsvortrag Jahrestagung Evangelischer Gemeinschaftsverband in Hessen und Nassau, Neukirchen, 23.6.2007.	
 
-
 29)	Evangelisieren – Christus kommuniziert in vielen Sprachen. Impulsreferat zur Behandlung der Projektstudie der Gemeinschaft Evangelischer Kirchen in Europa (GEKE) „Evangelisch Evangelisieren“ während der Jahrestagung der Nord-West-Gruppe der GEKE, Kassel, 21.2.2008.
 
 30)	Hinterm Horizont geht’s weiter! Kirchen im Aufbruch zu ökumenisch-missionarischer Horizontverschmelzung. Impulsvortrag auf der Jahrestagung des Evangelischen Missionswerkes in Südwestdeutschland / Stuttgart (ems) in der Evangelischen Akademie  Hofgeismar, 20.4.2009.
@@ -317,7 +316,6 @@ Vortrag vor römisch-katholischen Studierenden KTS Marburg 21.5.2010.
 39)	The Importance of Worldwide Church-Fellowships for the Evangelical Church of Kurhessen-Waldeck (EKKW), Vortrag an der Universität von Balamand/ Libanon, 15.3.2011.
 
 40)	Taufe – Sakramentaler Fokus des Missionsgeschehens. Missionstheologische und –geschichtliche Reflexionen zum Thema Taufe. Vortrag auf der Ehemaligentagung der Vereinten Evangelischen Mission, Wuppertal,  8.4.2011. 
-
 
 41)	Religion, Kirchen und Ökumene in Rumänien – im Kontext eines zusammenwachsenden Europas. Vortrag bei der Europa Union am 7.Mai 2008
 
@@ -402,18 +400,20 @@ Deutsche Evangelische Weltmission nach 1945 in der Schnittstelle zwischen den Na
 
 78)	Die Zukunft der Interkulturellen Theologie. Impuls auf der ACKiN- Sitzung am 11. März 2022 in der FIT Hermannsburg
 
-79)	["FIT für Interkulturelle Kirchen und Theologien …“ -  Plädoyer für einen dialogisch-missionalen und transformativen Glauben, Impulsvortrag zur Verabschiedung aus der FIT am 30.7.2022, Hermannsburg, Aula.][6] 
+79)	["FIT für Interkulturelle Kirchen und Theologien …“ -  Plädoyer für einen dialogisch-missionalen und transformativen Glauben, Impulsvortrag zur Verabschiedung aus der FIT am 30.7.2022, Hermannsburg, Aula.][6]
 
-80)	„Prophetic dialogue – A chance for Intercultural Ecumenical Cooperation and the Reform of Missiology”, Vortrag auf dem Gedächtnissymposium für Andrea Fröchtling, FIT Hermannsburg, 3.-5. Mai 2023.               
+80) Apologetik : „Verteidigung… des christlichen Glaubens“ – Wer? Wann? Wie?   SMD- Gruppe Marburg- 14. Juni 2023.
 
-81)	Apologetik : „Verteidigung… des christlichen Glaubens“ – Wer? Wann? Wie?   SMD- Gruppe Marburg- 14. Juni 2023.
+81) „UBUNTU – Dazu wir!  Was uns afrikanische Philosophie, auch in der Gemeinschaft, bedeuten kann. Geschwisterlichkeit in europäischen Diakoniestiftungen (wie DBSW) und Inspirationen aus afrikanischen Ubuntu- Kontexten“, Vortrag beim Jahrestag der Diakonischen Brüder- und Schwesternschaft Wittekindshof (Diakonische Stiftung Wittekindshof), Bad Oeynhausen, 10. November 2023.
 
-82)	„UBUNTU – Dazu wir!  Was uns afrikanische Philosophie, auch in der Gemeinschaft, bedeuten kann. Geschwisterlichkeit in europäischen Diakoniestiftungen (wie DBSW) und Inspirationen aus afrikanischen Ubuntu- Kontexten“, Vortrag beim Jahrestag der Diakonischen Brüder- und Schwesternschaft Wittekindshof (Diakonische Stiftung Wittekindshof), Bad Oeynhausen, 10. November 2023.
+82) [Können wir Frieden schaffen? Eisenhüttenstadt 5. Apr. 2024.][13]
 
-83)	[Können wir Frieden schaffen? Eisenhüttenstadt 5. Apr. 2024.][13]
+83) "Revamping our Christian ministries, churches and institutions to engage new cultural identities", Cross Cultural Christian Leaders Conference (CCCL), Himmelsfels Community Spangenberg, 15. Mai 2026.
 
-84) "Spiegel der Missionsgeschichte. 73 Jahre 'Jahrbuch Mission' 1951 bis 2024", in: Mission als Mosaik. Ein umstrittener Begriff weltweit im Wandel. Jahrbuch Mission, hg. v. Evangelischen Missionswerk in Deutschland und vom Verband evangelischer Missionskonferenzen, Hamburg, 2024, 55-62.
-     
+84) "Openness for opponents in a learning and transforming community. What Intercultural theology can contribute to the development and profile of democratic cultures", VID University workshop on 'Freedom of expression. Freedom of belief', Stavanger /Norwegen, 4.September 2026.
+
+
+      
 [1]:https://wilhelm.richebaecher.org/assets/pdfs/Schöpfung_das_sind_Mensch_und_Natur.pdf
 [2]:https://wilhelm.richebaecher.org/assets/pdfs/Sprachfähigkeit_Ziel_theol_Ausbildung_2020.pdf
 [3]:https://wilhelm.richebaecher.org/assets/pdfs/When_life_ties_together_2020.pdf
