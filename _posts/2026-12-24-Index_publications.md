@@ -408,7 +408,7 @@ Deutsche Evangelische Weltmission nach 1945 in der Schnittstelle zwischen den Na
 
 82) [Können wir Frieden schaffen? Eisenhüttenstadt 5. Apr. 2024.][13]
 
-83) "Missio Dei - Way to of the colonial mission-paradigm?" Presentation at the Conference 'Mission postcolonial - does that work?' of the Mission Academy at the University of Hamburg, June 11 , 2025.
+83) "Missio Dei - Way out of the colonial mission-paradigm?" Presentation at the Conference 'Mission postcolonial - does that work?' of the Mission Academy at the University of Hamburg, June 11 , 2025.
 
 84) "Revamping our Christian ministries, churches and institutions to engage new cultural identities", Cross Cultural Christian Leaders Conference (CCCL), Himmelsfels Community Spangenberg, 15. Mai 2026.
 
