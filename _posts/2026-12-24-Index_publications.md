@@ -408,9 +408,13 @@ Deutsche Evangelische Weltmission nach 1945 in der Schnittstelle zwischen den Na
 
 82) [Können wir Frieden schaffen? Eisenhüttenstadt 5. Apr. 2024.][13]
 
-83) "Revamping our Christian ministries, churches and institutions to engage new cultural identities", Cross Cultural Christian Leaders Conference (CCCL), Himmelsfels Community Spangenberg, 15. Mai 2026.
+83) "Missio Dei - Way to of the colonial mission-paradigm?" Presentation at the Conference 'Mission postcolonial - does that work?' of the Mission Academy at the University of Hamburg, June 11 , 2025.
 
-84) "Openness for opponents in a learning and transforming community. What Intercultural theology can contribute to the development and profile of democratic cultures", VID University workshop on 'Freedom of expression. Freedom of belief', Stavanger /Norwegen, 4.September 2026.
+84) "Revamping our Christian ministries, churches and institutions to engage new cultural identities", Cross Cultural Christian Leaders Conference (CCCL), Himmelsfels Community Spangenberg, 15. Mai 2026.
+
+85) "Fellow Creaturehood as Criterion: A Systematic-theological Positioning of Agrartheology" Presentation at the conference 'Agrartheology. Why Theological Education requires this new field of study.' of the Academy International Ecumene at the University of Hamburg, May 19- 20, 2026.
+
+86) "Openness for opponents in a learning and transforming community. What Intercultural theology can contribute to the development and profile of democratic cultures", VID University workshop on 'Freedom of expression. Freedom of belief', Stavanger /Norwegen, 4.September 2026.
 
 
       
